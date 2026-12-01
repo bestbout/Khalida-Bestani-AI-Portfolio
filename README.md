@@ -56,7 +56,7 @@ My background in XR Design & Development introduced me to immersive digital envi
 
 I am interested in combining this background with AI to explore intelligent virtual environments and adaptive training simulations.
 
-[Explore my XR projects on ArtStation]([ADD-YOUR-ARTSTATION-LINK](https://www.artstation.com/myartstation/projects))
+[Explore my XR projects on ArtStation]([ADD-YOUR-ARTSTATION-LINK](https://www.artstation.com/myartstation/projects)
 
 ## Technical Skills & Tools
 
