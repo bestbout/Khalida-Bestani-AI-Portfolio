@@ -27,7 +27,7 @@ Text classification, sentiment analysis, topic modeling, Named Entity Recognitio
 
 [View Project](https://github.com/bestbout/NLP-Portfolio_KhalidaBestani)
 
-### 2. Machine Learning Coursework
+### 2. Machine Learning 
 Python, machine learning exercises, data exploration, and model development.
 
 [View Project](https://github.com/bestbout/ITAI-1371_ML_Courses)
@@ -37,7 +37,7 @@ Applied AI coursework and computer vision projects.
 
 [View Project](https://github.com/bestbout/Applied-AI-Portfolio---Khalida-Bestani)
 
-### 4. AI Applications Portfolio
+### 4. AI Applications 
 Exploring AI applications across different industries.
 
 [View Project](https://github.com/bestbout/AI-Applications-Portfolio-Khalida-Bestani)
