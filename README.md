@@ -3,7 +3,7 @@
 
 ## About Me
 
-I am an Artificial Intelligence student at Houston Community College (HCC), interested in exploring how AI can solve real-world problems and improve the way people interact with technology.
+I am an Artificial Intelligence student at Houston City College (HCC), interested in exploring how AI can solve real-world problems and improve the way people interact with technology.
 
 My learning journey combines Artificial Intelligence, Machine Learning, Natural Language Processing, Computer Vision, and AI applications.
 
@@ -50,7 +50,7 @@ A retrieval-based customer-support assistant developed as a group project.
 ## XR Design & Development
 
 **Associate Degree – Digital Communication, XR Design & Development**  
-Houston Community College | December 2024
+Houston City College | December 2024
 
 My background in XR Design & Development introduced me to immersive digital environments and interactive experiences.
 
