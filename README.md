@@ -1,3 +1,4 @@
+![Khalida Bestani AI Portfolio](images/portfolio-banner.png)
 # Khalida-Betsani-AI-Portfolio
 
 # Khalida Bestani | AI Portfolio
