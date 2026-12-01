@@ -42,7 +42,7 @@ Exploring AI applications across different industries.
 
 [View Project](https://github.com/bestbout/AI-Applications-Portfolio-Khalida-Bestani)
 
-### 5. Small Business Helper
+### 5. Small Business Helper - Data Science in AI
 A retrieval-based customer-support assistant developed as a group project.
 
 [View Project](https://github.com/bestbout/Khalida-Bestani-AI-DataScience-ITAI2377)]
