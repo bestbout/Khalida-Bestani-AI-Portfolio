@@ -45,7 +45,7 @@ Exploring AI applications across different industries.
 ### 5. Small Business Helper
 A retrieval-based customer-support assistant developed as a group project.
 
-[[Add project repository link](https://github.com/bestbout/Khalida-Bestani-AI-DataScience-ITAI2377)]
+[View Project](https://github.com/bestbout/Khalida-Bestani-AI-DataScience-ITAI2377)]
 
 ## XR Design & Development
 
