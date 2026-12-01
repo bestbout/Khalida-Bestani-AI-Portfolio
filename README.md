@@ -1,6 +1,5 @@
 # Khalida Bestani | AI Portfolio
 
-![AI Portfolio Banner](images/portfolio-banner.png)
 
 ## About Me
 
