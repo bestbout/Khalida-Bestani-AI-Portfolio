@@ -69,13 +69,6 @@ I am interested in combining this background with AI to explore intelligent virt
 - **Database:** Oracle APEX
 - **Version Control:** Git, GitHub
 
-## Education
-
-**Houston Community College**
-- A.A.S. Artificial Intelligence – Expected June 2027
-- A.A. Digital Communication – XR Design & Development – December 2024
-- A.A. Business Administration – May 2020
-
 ## Future Goals
 
 I want to continue developing my practical experience in Artificial Intelligence, Machine Learning, and Computer Vision.
