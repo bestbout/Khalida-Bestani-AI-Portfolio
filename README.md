@@ -35,7 +35,7 @@ Python, machine learning exercises, data exploration, and model development.
 ### 3. Applied AI and Computer Vision
 Applied AI coursework and computer vision projects.
 
-[View Project](https://github.com/bestbout/Applied-AI-Portfolio---Khalida-Bestani)
+[View Project](https://github.com/bestbout/Computer-Vision-and-ML-Khalida-Bestani))
 
 ### 4. AI Applications 
 Exploring AI applications across different industries.
